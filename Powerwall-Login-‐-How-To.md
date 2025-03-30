@@ -12,6 +12,24 @@ pip install pypowerwall
 python3 -m pypowerwall scan
 ```
 
+```
+pyPowerwall Network Scanner [0.1.2]
+Scan local network for Tesla Powerwall Gateways
+
+    Your network appears to be: 10.0.1.0/24
+
+    Enter Network or press enter to use 10.0.1.0/24: 
+
+    Running Scan...
+      Host: 10.0.1.16 ... OPEN - Not a Powerwall
+      Host: 10.0.1.26 ... OPEN - Not a Powerwall
+      Host: 10.0.1.36 ... OPEN - Found Powerwall 1232100-00-E--TG123456789ABG
+      Done                           
+
+Discovered 1 Powerwall Gateway
+     10.0.1.36 [1232100-00-E--TG123456789ABG]
+```
+
 ## Step 2 - Browser
 
 Using your browser, go to the IP address identified in Step 1. On most systems, you will be presented with a security warning simliar to this one from Safari:
